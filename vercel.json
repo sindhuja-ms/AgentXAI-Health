@@ -1,5 +1,6 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
   "buildCommand": "npm --prefix frontend-react install && npm --prefix frontend-react run build",
   "outputDirectory": "frontend-react/dist",
   "functions": {
@@ -19,4 +20,3 @@
     }
   ]
 }
-
