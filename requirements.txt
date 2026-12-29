@@ -1,0 +1,18 @@
+# AgentXAI-Health: Minimal Runtime Dependencies for Vercel Python Serverless
+# Full local/dev environment freeze is preserved in requirements-dev.txt
+
+fastapi
+uvicorn
+pydantic
+python-dotenv
+scikit-learn==1.9.1
+pandas
+numpy
+joblib
+shap
+lime
+matplotlib
+langgraph
+langchain
+langchain-core
+langchain-google-genai
